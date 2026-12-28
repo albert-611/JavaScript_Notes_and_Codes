@@ -62,9 +62,7 @@ let gpa = student.map(el => {
 // Use filter() when you want to select specific elements.
 let nums = [2, 4, 1, 5, 7, 9, 7, 4, 7, 9, 5];
 
-let ans = nums.filter((el) => {
-    return el % 2 !== 0;
-});
+let ans = nums.filter((el) => el % 2 !== 0);
 console.log(ans);
 
 // ! every
@@ -93,12 +91,12 @@ let result = int.reduce((max, el) => {
 console.log(result);
 
 //! Default Parameters
-function sum (a=8, b = 3){ // b = 3 is default // dont set singly first element as default
+function sum3 (a=8, b = 3){ // b = 3 is default // dont set singly first element as default
     return a + b;
 }
-console.log(sum(2,5)); // 7 ( a = 2, b = 5)
-console.log(sum(2)); // 5 ( a = 2, (default)b = 3)
-console.log(sum()); // 5 ((default) a = 8, (default)b = 3)
+console.log(sum3(2,5)); // 7 ( a = 2, b = 5)
+console.log(sum3(2)); // 5 ( a = 2, (default)b = 3)
+console.log(sum3()); // 5 ((default) a = 8, (default)b = 3)
 
 //! Spread
 console.log(...nums);
@@ -144,7 +142,6 @@ console.log(minimum(2, 4, 7, 4, -1, 34, -150, -146, -23));
 
 
 //! Destructuring (array)
-
 let names = ["albert", "smith", "Shanto", "Bala"];
 let [winner, runnerup, secondRunnerup,...others] = names;
 console.log(winner);
@@ -153,7 +150,6 @@ console.log(winner, secondRunnerup, secondRunnerup);
 console.log(winner, secondRunnerup, secondRunnerup, others);
 
 //! Destructuring (Objects)
-
 const stu1 = {
     name : "Albert",
     age : 21,
