@@ -49,6 +49,72 @@ let arr = ["Australia", "Germany", "United States of America"];
 console.log(longindex(arr));
 
 
+// ?  practice Question Part-2
+
+// ! Qs1. Write an arrow function named arrayAverage that accepts an array of numbers
+// ! and returns the average of those numbers.
+
+let nums = [1, 2, 6, 3 , 7, 8 ,3 ];
+
+const avg = (nums) => {
+    let total = 0;
+    for(num of nums){
+        total += num;
+    }
+
+    let length = nums.length;
+
+    return Number((total / length).toFixed(2));
+};
+
+console.log(avg(nums));
+
+// ! Qs2. Write an arrow function named isEven() that takes a single argument a, validates the input using try...catch, and determines whether the number is even or odd.
+
+let isEven = (a) => {
+    try {
+        if(typeof (a) != "number" || Number.isNaN(a)){
+            throw new TypeError("Input must be valid number");
+        }
+        if(!Number.isInteger(a)){
+            throw new RangeError("Input must be an Integer");
+        }
+
+        if(a % 2 == 0) return "Even";
+        else return "Odd";
+    }
+
+    catch (error) {
+        console.log("-------------\n",a,"\n-------------");
+        console.error(`${error.name} : ${error.message}`);
+        return null;
+    }
+};
+
+console.log(isEven(4));       
+console.log(isEven(7));       
+console.log(isEven("hello"));
+console.log(isEven(6.5));
+
+
+// ! Qs 3
+
+const object = {
+    message : "Hello World!",
+
+    logMessage (){
+        console.log(this.message);
+    }
+};
+
+let id1  = setInterval(() => object.logMessage(), 2000);
+
+setTimeout(() => {
+    clearInterval(id1);
+},6000);
+
+
+
 
 
 
